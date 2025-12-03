@@ -4,6 +4,13 @@
     <test name="Login Tests">
         <classes>
             <class name="demoblazeAutomation.tests.LoginTest"/>
+            <class name="demoblazeAutomation.tests.CartTest"/>
+            <class name="demoblazeAutomation.tests.LogoutTest"/>
+            <class name="demoblazeAutomation.tests.OrderTest"/>
+            <class name="demoblazeAutomation.tests.ProductTest"/>
+            <class name="demoblazeAutomation.tests.ResponsiveTest"/>
+            <class name="demoblazeAutomation.tests.SignUpTest"/>
+            <class name="demoblazeAutomation.tests.UIUXTest"/>
         </classes>
     </test>
 </suite>
